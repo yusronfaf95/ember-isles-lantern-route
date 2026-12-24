@@ -18,6 +18,5 @@ Still needed before submission:
 
 Assets: at the owner's request, two of his own VELMARA assets were copied in
 on 2026-12-24 (after opening): the VELMARA emblem (resized from the VELMARA v7 app icon) and VELMARA main
-theme (toggled with M / first click), both inlined as data: URIs in
- game/index.html. No VELMARA code was copied; all
+theme (toggled with M / first click), emblem inlined in game/index.html, theme as a data: URI in game/theme.min.js (keeps index.html under the 1 MiB gate cap). No VELMARA code was copied; all
 gameplay code in game/index.html was written in-session after opening.
