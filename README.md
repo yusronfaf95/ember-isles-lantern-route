@@ -14,3 +14,7 @@ VELMARA main theme is included as a data URI in `game/theme.min.js`
 
 Screenshot staging: `?shot=play` and `?shot=end` pose the game for the
 three required screenshots; normal play is unaffected.
+
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/yusronfaf95/ember-isles-lantern-route/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/yusronfaf95/ember-isles-lantern-route/reward.svg)
