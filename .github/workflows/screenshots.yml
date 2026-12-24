@@ -11,9 +11,11 @@ jobs:
       - name: Capture game screenshots
         run: |
           mkdir -p screenshots
-          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1920,1080 --virtual-time-budget=8000 --screenshot=screenshots/01-start.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/"
-          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1920,1080 --virtual-time-budget=8000 --screenshot=screenshots/02-play.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/?shot=play"
-          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1920,1080 --virtual-time-budget=8000 --screenshot=screenshots/03-end.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/?shot=end"
+          rm -f screenshots/*.png screenshots/*.jpg
+          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1280,720 --virtual-time-budget=8000 --screenshot=screenshots/01-start.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/"
+          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1280,720 --virtual-time-budget=8000 --screenshot=screenshots/02-play.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/?shot=play"
+          google-chrome --headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1280,720 --virtual-time-budget=8000 --screenshot=screenshots/03-end.png "https://yusronfaf95.github.io/ember-isles-lantern-route/game/?shot=end"
+          for f in screenshots/*.png; do convert "$f" -quality 90 "${f%.png}.jpg"; rm "$f"; done
           ls -lh screenshots
       - name: Commit screenshots
         run: |
